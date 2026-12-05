@@ -108,6 +108,8 @@ indel frequencies and reporting a held-out score against a shuffled-label contro
 v3 also scanned one strand only, accepted `TTTT` PAMs, and screened human off-targets
 against a single 1.8 kb mRNA.
 
+`report/Report.pdf` is the original v3 write-up, kept for reference.
+It describes the superseded method and its conclusions no longer hold.
 ---
 
 ## References
